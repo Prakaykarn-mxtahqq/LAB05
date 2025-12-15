@@ -88,6 +88,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
     final updatedUser = User(
       name: _nameController.text.trim(),
       email: _emailController.text.trim(),
+      phone: _phone_controller_helper().text.trim(),
     );
 
     setState(() => _isSaving = false);
