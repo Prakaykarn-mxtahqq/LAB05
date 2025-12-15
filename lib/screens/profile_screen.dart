@@ -112,7 +112,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
           key: _formKey,
           child: Column(
             children: [
-              // Avatar (ไม่ใช้ image picker)
               Center(
                 child: CircleAvatar(
                   radius: 50,
@@ -213,6 +212,5 @@ class _ProfileScreenState extends State<ProfileScreen> {
     );
   }
 
-  // helper to return phone controller in expressions
   TextEditingController _phone_controller_helper() => _phoneController;
 }
