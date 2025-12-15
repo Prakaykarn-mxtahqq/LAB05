@@ -27,7 +27,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
     final User? user = (args is User) ? args : null;
     _nameController = TextEditingController(text: user?.name ?? '');
     _emailController = TextEditingController(text: user?.email ?? '');
-    // _phoneController.text = user?.phone ?? '';
+    _phone_controller_helper().text = '';
   }
 
   @override
